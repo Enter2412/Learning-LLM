@@ -1,0 +1,9 @@
+.env
+**/.env
+.myenv/
+**/..myenv
+__pycache__/
+*.pyc
+.github
+**/.github
+*/.github
