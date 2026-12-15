@@ -14,6 +14,7 @@ while(True):
     print("write yes for ask // write exist if you want to exist")
     follow_Question = input()
     if follow_Question == "exist":
+        print("Thank You use of Sharthi...... Welcome Again When Ever You have Doubt")
         break
     else:
         print ("Next Question :- ")
